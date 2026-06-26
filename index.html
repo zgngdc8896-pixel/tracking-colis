@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPORT TURQUIE TRANSIT - Vente de gros et detail</title>
+  <meta name="description" content="Site e-commerce moderne pour la vente de gros et detail depuis la Turquie vers le monde. Telephones, electromenager, mode, parfums, whiskies et accessoires.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="IMPORT TURQUIE TRANSIT">
+        <span class="brand-mark">AG</span
+        <span>
+          <strong>IMPORT TURQUIE TRANSIT</strong>
+          <small>Turquie -> Monde</small>
+        </span>
+      </a>
+
+      <div class="nav-links" aria-label="Navigation principale">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#prix">Prix fournisseurs</a>
+        <a href="#commande">Commander</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="cart-button" type="button" data-open-cart aria-label="Ouvrir le panier">
+        <span>Panier</span>
+        <strong data-cart-count>0</strong>
+      </button>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Entreprise de vente de gros et en detail</p>
+        <h1>IMPORT TURQUIE TRANSIT</h1>
+        <p class="hero-text">Stock scelle avec accessoires disponible en Turquie. iPhone, Pixel, Samsung, tablettes, electromenager, vetements, parfums et whiskies avec expedition Turquie vers le monde.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#catalogue">Voir les produits</a>
+          <a class="ghost-link" href="#commande">Passer commande</a>
+        </div>
+      </div>
+
+      <div class="hero-stats" aria-label="Informations principales">
+        <article>
+          <strong>Turquie</strong>
+          <span>Localisation fournisseur</span>
+        </article>
+        <article>
+          <strong>Monde</strong>
+          <span>Expedition internationale</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>Batteries annoncees</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Avantages">
+      <article>
+        <span>Stock carton</span>
+        <strong>Accessoires + scelle</strong>
+      </article>
+      <article>
+        <span>Origine</span>
+        <strong>USA et Europe</strong>
+      </article>
+      <article>
+        <span>Commande</span>
+        <strong>Formulaire + WhatsApp</strong>
+      </article>
+      <article>
+        <span>Activite</span>
+        <strong>Gros et detail</strong>
+      </article>
+    </section>
+
+    <section class="category-strip" aria-label="Categories populaires">
+      <button class="category-pill is-active" type="button" data-filter="all">Tout</button>
+      <button class="category-pill" type="button" data-filter="iphone">iPhone</button>
+      <button class="category-pill" type="button" data-filter="pixel">Pixel</button>
+      <button class="category-pill" type="button" data-filter="samsung">Samsung</button>
+      <button class="category-pill" type="button" data-filter="tablette">Tablettes</button>
+      <button class="category-pill" type="button" data-filter="maison">Electromenager</button>
+      <button class="category-pill" type="button" data-filter="mode">Vetements</button>
+      <button class="category-pill" type="button" data-filter="parfum">Parfums</button>
+      <button class="category-pill" type="button" data-filter="whisky">Whiskies</button>
+    </section>
+
+    <section class="section" id="catalogue">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Catalogue premium</p>
+          <h2>Produits prets a vendre</h2>
+        </div>
+        <p>Filtre par categorie, ajoute au panier, puis envoie une commande propre sur WhatsApp avec tes informations client.</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span>Rechercher</span>
+          <input type="search" data-search placeholder="Ex: iPhone 15, Pixel 9, parfum...">
+        </label>
+        <label class="sort-box">
+          <span>Trier</span>
+          <select data-sort>
+            <option value="default">Catalogue</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix decroissant</option>
+            <option value="name">Nom A-Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" data-product-grid></div>
+    </section>
+
+    <section class="price-list" id="prix">
+      <div class="price-copy">
+        <p class="eyebrow">Prix fournisseurs Turquie</p>
+        <h2>Liste rapide pour clients revendeurs</h2>
+        <p>Les montants sont affiches en CFA et en dollars pour faciliter la vente, la negociation et les commandes groupees.</p>
+      </div>
+      <div class="price-board" data-price-board></div>
+    </section>
+
+    <section class="deals">
+      <div class="deal-copy">
+        <p class="eyebrow">Pack revendeur</p>
+        <h2>Compose un lot mixte et envoie la demande en un clic.</h2>
+        <p>Ideal pour boutiques, grossistes, pages Instagram, statuts WhatsApp et commandes de revente.</p>
+      </div>
+      <div class="deal-panel">
+        <span class="deal-label">Offre du moment</span>
+        <strong>Lot boutique premium</strong>
+        <p>3 smartphones + 2 parfums + 1 tenue fashion avec confirmation fournisseur.</p>
+        <button class="primary-button" type="button" data-pack-button>Ajouter le pack</button>
+      </div>
+    </section>
+
+    <section class="section split-section" id="commande">
+      <div>
+        <p class="eyebrow">Commande rapide</p>
+        <h2>Formulaire client</h2>
+        <p class="section-note">Le resume du panier est prepare automatiquement. Remplace simplement le numero WhatsApp dans <strong>script.js</strong> par ton numero reel.</p>
+      </div>
+
+      <form class="order-form" data-order-form>
+        <label>
+          Nom complet
+          <input type="text" name="name" placeholder="Ex: Amadou Diallo" required>
+        </label>
+        <label>
+          Telephone WhatsApp
+          <input type="tel" name="phone" placeholder="Ex: +229 01 00 00 00 00" required>
+        </label>
+        <label>
+          Ville / Pays
+          <input type="text" name="city" placeholder="Ex: Cotonou, Benin" required>
+        </label>
+        <label>
+          Reseau prefere
+          <select name="network" required>
+            <option value="WhatsApp">WhatsApp</option>
+            <option value="Instagram">Instagram</option>
+            <option value="Telegram">Telegram</option>
+            <option value="Facebook">Facebook</option>
+            <option value="TikTok">TikTok</option>
+          </select>
+        </label>
+        <label class="full">
+        moyen de paiement
+        <select name="network"required>
+          <option value="Airtel">Airtel</option>
+          <option value="orange money">orange money</option>
+          <option value="mtn money">mtn money</option>
+          <option value="Mpesa">Mpesa</option>
+          <option value="moov money">moov money</option>
+        </select>
+        </label>
+          Details de commande
+          <textarea name="details" rows="7" placeholder="Les produits du panier apparaitront ici."></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="primary-button" type="submit">Envoyer sur WhatsApp</button>
+          <button class="secondary-button" type="button" data-fill-demo>Remplir un exemple</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" data-cart-drawer aria-label="Panier">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Votre selection</p>
+        <h2>Panier</h2>
+      </div>
+      <button class="icon-button" type="button" data-close-cart aria-label="Fermer le panier">x</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total estime</span>
+        <strong data-cart-total>$0</strong>
+      </div>
+      <button class="primary-button" type="button" data-checkout>Preparer la commande</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" data-cart-backdrop></div>
+
+  <footer class="footer" id="contact">
+    <div>
+      <strong>IMPORT TURQUIE TRANSIT</strong>
+      <p>Vente de gros et detail depuis la Turquie vers le monde.</p>
+    </div>
+    <div class="socials" aria-label="Reseaux sociaux">
+      <a href="" target="_blank" rel="noreferrer"https://wa.me/message/7S5IG63I2V25P1>WhatsApp</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Telegram">Telegram</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/message/7S5IG63I2V25P1?text=Bonjour%20Anatolia%20Global%20Market%2C%20je%20veux%20passer%20une%20commande." target="_blank" rel="noreferrer" aria-label="Commander sur WhatsApp">
+    WhatsApp
+  </a>
+</body>
+</html>
